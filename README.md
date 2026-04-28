@@ -6,11 +6,11 @@ EcoTime is an intelligent system that helps users perform digital activities at 
 
 ## Features
 
-- 🌿 Identifies **Green Time Windows**
-- 🤖 Machine Learning-based carbon prediction
-- 🌐 Real-time data using ElectricityMap API
-- 🔄 Hybrid system (API + ML fallback)
-- 🎨 Simple and user-friendly interface
+- Identifies **Green Time Windows**
+- Machine Learning-based carbon prediction
+- Real-time data using ElectricityMap API
+- Hybrid system (API + ML fallback)
+- Simple and user-friendly interface
 
 ---
 
